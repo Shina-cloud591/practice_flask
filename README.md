@@ -1,64 +1,54 @@
 <div align="center">
 
-  # 🧪 Flask Backend Practice Lab
+  # 🧪 Flask Practice Lab
 
-  <!-- نشان‌های خوشگل و رنگی -->
-  <img src="https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-3.0-000000?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/Status-Active_Learning-success?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Dev-Shina-ff69b4?style=for-the-badge" />
+  <!-- مدال‌های رنگی -->
+  <img src="https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-Learning-orange?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/By-Shina-ff69b4?style=for-the-badge" />
 
   <br />
 
   <p align="center">
-    <b>My step-by-step hands-on journey mastering Backend Engineering with Python & Flask 🚀</b>
+    <b>My practice code and simple exercises for learning Flask. 🚀</b>
   </p>
 
 </div>
 
 ---
 
-## 📌 About This Repository
+## 📌 About
 
-Welcome to my dedicated Flask learning lab!  
-This space documents my progressive progress, exercises, and architectural implementations while studying backend development.
+Hi! I am **Shina**. 👋  
+This is my repository for learning **Flask** and **Python backend development**.
 
-* **Goal:** Build clean, scalable, and well-structured backend applications.
-* **Target:** Production-grade Flask mastery for international engineering standards.
-
----
-
-## 🗂️ Learning Roadmap & Chapters
-
-| Chapter | Topic | Status | Link |
-| :--- | :--- | :---: | :---: |
-| **01** | Routing, Dynamic URLs & App Setup | 🟢 Completed | [View Chapter](./chapter-01) |
-| **02** | Jinja2 Templates & HTML Integration | 🟡 In Progress | [View Chapter](./chapter-02) |
-| **03** | Forms & Request Handling | ⚪ Pending | Coming Soon |
-| **04** | Databases & SQLAlchemy | ⚪ Pending | Coming Soon |
+* I write simple code step by step.
+* I practice every chapter here.
 
 ---
 
-## 🛠️ Tech Stack
+## 📂 Chapters
+
+| Chapter | What I Learned | Status |
+| :--- | :--- | :---: |
+| **Chapter 01** | Basic Routes & URLs | 🟠 In Progress |
+| **Chapter 02** | HTML Templates & Jinja | ⚪ Next |
+| **Chapter 03** | Forms & User Inputs | ⚪ Next |
+| **Chapter 04** | Database & SQL | ⚪ Next |
+
+---
+
+## 🛠️ Tools
 
 * **Language:** Python 🐍
 * **Framework:** Flask 🌶️
-* **Tools:** Git, VS Code, Postman
+* **Editor:** VS Code 💻
 
 ---
 
-## 🚀 How to Run Locally
+## 🚀 How to Run
+
+1. **Install Flask:**
 ```bash
-# 1. Clone this repository
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
-
-# 2. Navigate to the project directory
-cd YOUR-REPO-NAME
-
-# 3. Create a virtual environment
-python -m venv venv
-source venv/bin/activate  # On Windows: venv\Scripts\activate
-
-# 4. Install dependencies & Run
-pip install flask
-flask run
+   pip install flask
+   
